@@ -4,7 +4,7 @@ A few notes on setting up a NodeJS development environment. You need this if you
 
 #### Requisites
 
->You'll need to create a new EC2 instance in the correct region (not all are available for use with Alexa). I chose Ireland. I also selected the first suggested free tier Amazon Machine Image (AMI). It looks like it's RHEL based.
+>You'll need to create a new EC2 instance. I also selected the first suggested free tier Amazon Machine Image (AMI). It looks like it's RHEL based.
 
 #### Install NodeJS
 
