@@ -10,4 +10,5 @@ This skill is currently live and can be enabled on Alexa. Simply ask _"Alexa ope
 
 Here are a few notes I made as I went along.
 
-* [**NodeJS**](https://github.com/gregdskb/shippingForecast/wiki/NodeJS)
+* [NodeJS](https://github.com/gregdskb/shippingForecast/wiki/NodeJS)
+* [SAM Local](https://github.com/gregdskb/shippingForecast/wiki/SAM-Local)
